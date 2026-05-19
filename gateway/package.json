@@ -8,7 +8,9 @@
     "start:dev": "nest start --watch",
     "build": "nest build",
     "format": "prettier --write \"src/**/*.ts\"",
-    "start:prod": "node dist/main.js"
+    "start:prod": "node dist/main.js",
+    "mock:service-a": "node mock/service-a.js",
+    "mock:service-b": "ts-node mock/service-b.ts"
   },
   "dependencies": {
     "@nestjs/common": "^10.0.0",
